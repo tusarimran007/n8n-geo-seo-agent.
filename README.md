@@ -18,9 +18,9 @@ An automated AI workflow built with **n8n** and **Google Gemini** that transform
 ---
 
 ## 🏗️ Workflow Architecture
-
-```text
 <img width="1713" height="875" alt="image" src="https://github.com/user-attachments/assets/a02feec2-e011-4485-8b6d-9c660b624c5e" />
+```text
+
 
 [On Form Submission] 
        │
